@@ -1,0 +1,119 @@
+{
+  "model_type": "Multinomial Softmax Classifier (L2-Regularized)",
+  "version": "2.0.0",
+  "features": [
+    "IA1",
+    "IA2",
+    "Quiz",
+    "Assignment",
+    "Topic_Test"
+  ],
+  "classes": [
+    "Excellent",
+    "Good",
+    "Average",
+    "Needs Improvement"
+  ],
+  "means": [
+    65.41778846153846,
+    65.29735576923079,
+    65.73990384615382,
+    67.45144230769232,
+    64.33533653846153
+  ],
+  "stds": [
+    17.346967450378237,
+    17.462947525468724,
+    17.59509995136279,
+    17.502414609148016,
+    17.217895888552984
+  ],
+  "weights": [
+    [
+      2.087413490069058,
+      1.9722119880331181,
+      1.334471115520255,
+      1.755547322471019,
+      1.8760068865970558
+    ],
+    [
+      0.4380588126373786,
+      0.46620806400074233,
+      0.8979456842278098,
+      0.5535733874339008,
+      0.5376166116110448
+    ],
+    [
+      -0.8627025765142016,
+      -0.6766001158481051,
+      -0.4673583114039882,
+      -0.2989407552093096,
+      -0.5324143896382694
+    ],
+    [
+      -1.662769726192236,
+      -1.7618199361857567,
+      -1.7650584883440792,
+      -2.010179954695605,
+      -1.881209108569831
+    ]
+  ],
+  "biases": [
+    -2.935603753859941,
+    2.0547875003764915,
+    2.6461931394155624,
+    -1.765376885932104
+  ],
+  "train_samples": 416,
+  "test_samples": 104,
+  "test_accuracy": 96.2,
+  "feature_importances": [
+    {
+      "feature": "IA1",
+      "importance": 21
+    },
+    {
+      "feature": "IA2",
+      "importance": 20.4
+    },
+    {
+      "feature": "Topic_Test",
+      "importance": 20.4
+    },
+    {
+      "feature": "Assignment",
+      "importance": 20.2
+    },
+    {
+      "feature": "Quiz",
+      "importance": 18
+    }
+  ],
+  "confusion_matrix": {
+    "Excellent": {
+      "Excellent": 22,
+      "Good": 0,
+      "Average": 0,
+      "Needs Improvement": 0
+    },
+    "Good": {
+      "Excellent": 0,
+      "Good": 24,
+      "Average": 0,
+      "Needs Improvement": 0
+    },
+    "Average": {
+      "Excellent": 0,
+      "Good": 2,
+      "Average": 23,
+      "Needs Improvement": 0
+    },
+    "Needs Improvement": {
+      "Excellent": 0,
+      "Good": 0,
+      "Average": 2,
+      "Needs Improvement": 31
+    }
+  },
+  "trained_at": "2026-12-13T06:46:57.646Z"
+}
